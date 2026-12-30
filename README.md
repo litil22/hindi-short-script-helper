@@ -1,6 +1,6 @@
 # Hindi Short Script Helper
 
-A local, dependency-free CLI for estimating voiceover duration and identifying long sentences in Hindi and Hinglish scripts. Requires Python 3.9+.
+A local, dependency-free CLI for estimating voiceover duration and identifying long sentences in Hindi and Hinglish scripts. Use Python 3.11 or newer (CI matrix: 3.11 and 3.13).
 
 ## Usage
 
